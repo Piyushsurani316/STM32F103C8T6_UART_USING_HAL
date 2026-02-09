@@ -56,8 +56,7 @@ static void MX_USART1_UART_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-int myNum = 2026; // Integer (whole number)
-char charData[20]; // Data holder
+
 /* USER CODE END 0 */
 
 /**
@@ -101,7 +100,7 @@ int main(void)
     /* USER CODE END WHILE */
 	  HAL_UART_Transmit(&huart1, (unsigned char *)"While reached\r\n", 15, 1000);
 	       HAL_Delay(100);
-	       sprintf(charData,"Number %d\r\n",myNum);
+
     /* USER CODE BEGIN 3 */
   }
   /* USER CODE END 3 */
